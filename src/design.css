@@ -1,0 +1,212 @@
+body, h1, h2, h3, h4, h5, h6, p, ul, ol {
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    background-image: url(background4.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    height: 100%;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  }
+ 
+  
+  p span {
+    background-color: rgba(128, 128, 128, 0.381);
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  
+  header {
+    text-align: center;
+    padding: 50px;
+  }
+  
+  header h1 {
+    font-size: 50px;
+    color: yellowgreen;
+    margin-bottom: 10px;
+  }
+  
+  header p {
+    font-size: 18px;
+    color: green;
+    font-family: Arial, sans-serif;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  }
+  
+  
+  nav {
+    margin-top: 20px;
+    text-align: center;
+  }
+  
+  nav ul {
+    list-style: none;
+  }
+  
+  nav ul li {
+    display: inline-block;
+    margin-right: 30px;
+  }
+  
+  nav ul li a {
+    display: block;
+    padding: 10px 20px;
+    font-size: 20px;
+    color: yellow;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    text-shadow: 10px 10px 10px rgb(0, 0, 0);
+  }
+  
+  nav ul li a:hover {
+    background-color: orange;
+    color: blue;
+  }
+  
+  main {
+    margin-top: 20px;
+  }
+  
+  .para {
+    text-align: center;
+    font-size: 30px;
+    color: yellow;
+    font-family: Arial, sans-serif;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  }
+  
+  .juice-menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+  
+  .juice-item {
+    background-color: rgba(255, 166, 0, 0.473);
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .juice-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+  
+  .juice-item img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+  
+  .juice-item h2 {
+    font-size: 24px;
+    color: #333;
+    margin-top: 10px;
+  }
+  
+  .juice-item p {
+    font-size: 16px;
+    color: #666;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    color: white;
+  }
+  
+  th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .divided-row td {
+    width: 33.33%;
+  }
+  .selected {
+    background-color: yellow;
+    color: black;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+  }
+  
+  footer p {
+    font-size: 14px;
+  }
+  
+  
+  .about-section {
+    text-shadow: 20px 20px 10px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+  }
+  
+  .about-section h1 {
+    font-size: 24px;
+    color: black;
+  ;
+  }
+  
+  .about-section p {
+    font-size: 20px;
+    color:#fff;
+    line-height: 1.5;
+    
+  }
+  
+  .about-section h2 {
+    font-size: 20px;
+    color: black;
+    margin-top: 20px;
+  }
+  
+  
+  .contact-section {
+    padding: 20px;
+  }
+  
+  .contact-section h1 {
+    font-size: 24px;
+    color: black;
+  }
+  
+  .contact-section h2 {
+    font-size: 20px;
+    color: black;
+    margin-top: 20px;
+  }
+  
+  .contact-section p {
+    font-size: 36px;
+    color: wheat;
+    line-height: 1.5;
+  }
+  
+  .contact-section a:hover {
+    text-decoration: underline;
+  }
+  table{
+    background-color:rgba(128, 128, 128, 0.4) ;
+  }
+  
+  
+  
